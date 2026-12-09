@@ -1,0 +1,1 @@
+"""MCMC name visualization package."""

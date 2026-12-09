@@ -1,0 +1,12 @@
+[project]
+name = "mcmcart"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "fonttools>=4.69.1",
+    "numpy>=2.4.6",
+    "pillow>=13.0.0",
+    "scikit-image>=0.26.0",
+    "scipy>=1.17.1",
+]
