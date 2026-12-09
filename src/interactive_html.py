@@ -308,7 +308,7 @@ def render_interactive_html(
       octx.fillStyle = "#000";
       octx.fillRect(0, 0, PLOT_W, PLOT_H);
 
-      const clean = (text || "ZACHARY").trim() || "ZACHARY";
+      const clean = (text || "NAME").trim() || "NAME";
       let fontSize = 160;
       octx.textBaseline = "middle";
       octx.textAlign = "left";
@@ -542,7 +542,7 @@ def render_interactive_html(
       const rate = totalProposals > 0 ? ((totalAccepted / totalProposals) * 100).toFixed(1) : "0.0";
       const rows = [
         ["Algorithm", "RandomWalkMH"],
-        ["Target", `'${{document.getElementById("nameInput").value.trim() || "ZACHARY"}}'`],
+        ["Target", `'${{document.getElementById("nameInput").value.trim() || "NAME"}}'`],
         [`Samples (${{chains.length}}ch)`, totalAccepted.toLocaleString()],
         ["Accept Rate", `${{rate}}%`],
       ];

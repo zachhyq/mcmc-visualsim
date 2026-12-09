@@ -17,6 +17,11 @@ def parse_args() -> argparse.Namespace:
         description="Generate an animated MCMC name visualization (SVG + interactive HTML)."
     )
     parser.add_argument("--name", default="ZACHARY", help="Target text to sample (default: ZACHARY)")
+    parser.add_argument(
+        "--html-name",
+        default="NAME",
+        help="Starting target text in the interactive HTML explorer (default: NAME)",
+    )
     parser.add_argument("--width", type=int, default=860, help="Plot width in pixels")
     parser.add_argument("--height", type=int, default=330, help="Plot height in pixels")
     parser.add_argument("--chains", type=int, default=10, help="Number of parallel MCMC chains")
@@ -82,7 +87,7 @@ def main() -> None:
         theme=args.theme,
     )
     html_path = None if args.no_html else render_interactive_html(
-        name=args.name,
+        name=args.html_name,
         output_path=args.html_out,
         width=args.width,
         height=args.height,

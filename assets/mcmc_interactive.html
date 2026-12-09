@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Interactive MCMC Name Explorer — ZACH</title>
+  <title>Interactive MCMC Name Explorer — NAME</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -148,7 +148,7 @@
   <div class="controls">
     <div class="ctrl-group">
       <label for="nameInput">Target</label>
-      <input id="nameInput" type="text" value="ZACH" maxlength="18" />
+      <input id="nameInput" type="text" value="NAME" maxlength="18" />
       <button id="applyNameBtn" class="primary">Apply</button>
     </div>
 
@@ -288,7 +288,7 @@
       octx.fillStyle = "#000";
       octx.fillRect(0, 0, PLOT_W, PLOT_H);
 
-      const clean = (text || "ZACHARY").trim() || "ZACHARY";
+      const clean = (text || "NAME").trim() || "NAME";
       let fontSize = 160;
       octx.textBaseline = "middle";
       octx.textAlign = "left";
@@ -522,7 +522,7 @@
       const rate = totalProposals > 0 ? ((totalAccepted / totalProposals) * 100).toFixed(1) : "0.0";
       const rows = [
         ["Algorithm", "RandomWalkMH"],
-        ["Target", `'${document.getElementById("nameInput").value.trim() || "ZACHARY"}'`],
+        ["Target", `'${document.getElementById("nameInput").value.trim() || "NAME"}'`],
         [`Samples (${chains.length}ch)`, totalAccepted.toLocaleString()],
         ["Accept Rate", `${rate}%`],
       ];
